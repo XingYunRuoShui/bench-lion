@@ -1,0 +1,13 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS R1 seed equality, variation, three walkable floors
+PASS R2 wall, fold, rotate in hand, unfold
+PASS R3 sweep diagonal vs straight, occupied end, folded pivot
+PASS R4 a bump attacks but does not advance
+One arrow   wait = 6 hp, 0 blocks   turn = 7 hp, 1 blocks
+PASS R5 time-locked arrow, same position, different action
+PASS R6 bell requires center, locked gate, two gifts, no free turn
+PASS R7 death and clean restart
+Run { "seed": 2718, "floor": 3, "phase": "win", "life": 7, "max": 7, "turns": 88, "spins": 9, "blocks": 6, "defeats": 14, "score": 759, "bells": 3, "gifts": ["tiger", "gild"], "pos": [12, 8], "food": 2 }
+PASS R8 recorded inputs, third-floor guardian, pickup and exit
+8/8 passed

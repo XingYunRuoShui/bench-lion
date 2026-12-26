@@ -1,0 +1,28 @@
+; TidepostLab - a seat for three
+config_version=5
+
+[application]
+config/name="板凳侠 · 分件台"
+run/main_scene="res://bench.tscn"
+config/features=PackedStringArray("4.5", "GL Compatibility")
+boot_splash/show_image=false
+boot_splash/bg_color=Color(0.065, 0.106, 0.119, 1)
+boot_splash/minimum_display_time=0
+
+[display]
+window/size/viewport_width=1440
+window/size/viewport_height=900
+window/size/window_width_override=1152
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[physics]
+common/physics_ticks_per_second=60
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/canvas_textures/default_texture_filter=2
+environment/defaults/default_clear_color=Color(0.05,0.089,0.107,1)
+
